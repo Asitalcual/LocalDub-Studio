@@ -1,0 +1,13 @@
+openai-whisper>=20231117
+moviepy>=1.0.3
+gTTS>=2.3.2
+transformers>=4.36.0
+torch>=2.1.0
+mutagen>=1.47.0
+sentencepiece>=0.1.99
+numpy>=1.24.0
+tqdm>=4.66.0
+torchaudio>=2.1.0
+soundfile>=0.12.1
+librosa>=0.10.1
+scipy>=1.11.0 

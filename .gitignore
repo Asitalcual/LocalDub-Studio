@@ -1,0 +1,25 @@
+# Environments
+venv/
+env/
+.env
+
+# Cache and temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+
+# Project-specific output and heavy files
+output/
+models/rvc/
+*.mp4
+*.mp3
+*.wav
+*.mkv
+*.pth
+*.index
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
